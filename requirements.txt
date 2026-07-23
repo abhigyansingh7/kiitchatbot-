@@ -1,0 +1,28 @@
+# --- Core web framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.7.0
+
+# --- Streamlit UI ---
+streamlit==1.38.0
+
+# --- LangChain core + integrations ---
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-chroma==0.1.2
+langchain-groq==0.1.9
+langchain-text-splitters==0.2.2
+
+# --- Vector store ---
+chromadb==0.5.3
+
+# --- ONNX Runtime embedding pipeline (replaces torch / transformers / sentence-transformers) ---
+fastembed==0.3.6
+onnxruntime==1.18.1
+
+# --- PDF extraction (ingestion pipeline only) ---
+pdfplumber==0.11.4
+
+# --- Utilities ---
+python-dotenv==1.0.1
+cachetools==5.4.0
